@@ -371,5 +371,8 @@ Scans every sample subfolder of the analysis directory, runs `qualityCheckAligne
 - Lower (even integer) `flatNum` for more aggressive flattening, and consider histogram matching.
 
 ## License and citation
+If you use MDR in your work, please cite:
 
-TODO: add a license file and the citation methods paper.
+Sharada L. Narayanan*, Anne K. Gormaley*, Collin Preszler, Alberto L. Vazquez, X. Tracy Cui. Microglia Data Refinement (MDR): An automated MATLAB pipeline for high dimensional microglia morphological analysis. Manuscript in preparation / submitted December 2026.
+
+A formal citation and DOI will be added upon preprint release.
